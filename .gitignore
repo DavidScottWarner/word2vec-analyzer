@@ -1,0 +1,14 @@
+# Private research data and local environment
+Training Materials/
+models/
+.venv/
+
+# Python and macOS clutter
+__pycache__/
+.DS_Store
+
+# Trained model files anywhere
+*.model
+*.npy
+*.wv
+*.bin
